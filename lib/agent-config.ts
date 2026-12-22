@@ -63,7 +63,7 @@ export function getService(slug: string): ServiceDef {
   return svc;
 }
 export function priceFor(svc: ServiceDef): string { return process.env[svc.priceEnv] ?? svc.defaultPrice; }
-export function serviceOrigin(): string { return (process.env.SERVICE_ORIGIN ?? "https://worldweather.vercel.app").replace(/\/$/, ""); }
+export function serviceOrigin(): string { return (process.env.SERVICE_ORIGIN ?? "https://planetweather.vercel.app").replace(/\/$/, ""); }
 export const BRAND = {
   name: process.env.SERVICE_NAME ?? "WorldWeather",
   tagline: "Global weather for AI agents — any city on Earth, pay per call, no API key.",

@@ -3,7 +3,7 @@ import { NextRequest, NextResponse } from "next/server";
 import { readJson, fail } from "../x402";
 import { logPayment } from "../payment-log";
 
-const UA = "WorldWeather/1.0 (https://worldweather.vercel.app; contact via site)";
+const UA = "WorldWeather/1.0 (https://planetweather.vercel.app; contact via site)";
 const cache = new Map<string, { at: number; data: unknown }>();
 async function cached<T>(key: string, ttlMs: number, fn: () => Promise<T>): Promise<T> {
   const hit = cache.get(key);
